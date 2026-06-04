@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is MIL-STD-129 about?",
+    "expect_keywords": ["marking", "shipment", "packaging"],
+    "expect_source": "MIL-STD-129R_CHG-2.pdf"
+  },
+  {
+    "question": "What information must appear on a unit pack label?",
+    "expect_keywords": ["national stock number", "nomenclature", "quantity"],
+    "expect_source": "MIL-STD-129R_CHG-2.pdf"
+  },
+  {
+    "question": "What does the solicitation require for delivery?",
+    "expect_keywords": ["delivery", "quantity"],
+    "expect_source": "SPE4A625T44SP.pdf"
+  }
+]

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*/__pycache__/
+.pytest_cache/
+.git/
+.files/
+indices/
+data/*.pdf
+.env
+*.md
+!chainlit.md
+assets/

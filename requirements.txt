@@ -1,0 +1,33 @@
+# Document-RAGx — curated, direct dependencies only.
+# Pinned to the versions this project was developed and tested against
+# (replacing the original ~300-package `pip freeze`). Python 3.11.
+
+# --- UI ---
+chainlit==2.8.1
+
+# --- Orchestration / LLM / embeddings ---
+langchain==0.3.27
+langchain-core==0.3.84
+langchain-ollama==0.3.8          # local LLM via Ollama
+langchain-huggingface==0.3.1     # sentence-transformers embeddings
+langchain-chroma==0.2.6
+langchain-text-splitters==0.3.11
+sentence-transformers==3.3.1
+
+# --- Vector store ---
+chromadb==1.1.1
+
+# --- Retrieval (sparse) ---
+rank-bm25==0.2.2
+
+# --- PDF ingestion ---
+langchain-pymupdf4llm==0.4.1
+pymupdf4llm==0.0.27
+PyMuPDF==1.26.4
+
+# --- Config ---
+django-environ==0.12.0           # provides the `environ` settings helper
+
+# --- Tests ---
+pytest==8.4.2
+pytest-asyncio==1.2.0
